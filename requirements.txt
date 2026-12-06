@@ -1,0 +1,13 @@
+discord.py>=2.4.0
+aiohttp>=3.9.0
+python-dotenv
+pytz
+requests
+
+# Optional / Feature extensions
+Pillow
+chat_exporter
+validators
+gspread
+mysql-connector-python
+google-generativeai

@@ -1,0 +1,387 @@
+{
+    "active_sessions": {},
+    "duty_history": {
+        "1400709967161327620": [
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-17T20:03:06.790565+05:30",
+                "end": "2026-07-17T21:03:06.795906+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-17T21:04:02.925508+05:30",
+                "end": "2026-07-17T22:04:02.930841+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-17T22:05:05.150005+05:30",
+                "end": "2026-07-17T23:05:05.152813+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-17T23:18:53.326371+05:30",
+                "end": "2026-07-18T00:18:53.350775+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-18T10:46:55.889222+05:30",
+                "end": "2026-07-18T11:46:55.899859+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-18T11:50:47.455741+05:30",
+                "end": "2026-07-18T12:50:47.465790+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-18T22:51:47.006600+05:30",
+                "end": "2026-07-18T23:51:47.009836+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            }
+        ],
+        "597479049077456916": [
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-18T20:15:30.667152+05:30",
+                "end": "2026-07-18T21:15:30.671757+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-18T21:18:01.011449+05:30",
+                "end": "2026-07-18T22:18:01.014090+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-18T22:18:18.888052+05:30",
+                "end": "2026-07-18T23:18:18.896824+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-19T19:35:29.917424+05:30",
+                "end": "2026-07-19T20:35:29.920831+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-19T20:43:30.387358+05:30",
+                "end": "2026-07-19T21:43:30.391134+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-19T22:02:45.099862+05:30",
+                "end": "2026-07-19T23:02:45.102802+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-19T23:03:10.282473+05:30",
+                "end": "2026-07-20T00:03:10.286816+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-20T10:37:15.507281+05:30",
+                "end": "2026-07-20T11:37:15.511784+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-20T11:37:32.168170+05:30",
+                "end": "2026-07-20T12:37:32.169792+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-20T12:37:48.050665+05:30",
+                "end": "2026-07-20T13:37:48.065771+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-20T20:05:34.076152+05:30",
+                "end": "2026-07-20T21:05:34.090909+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-20T21:21:13.554415+05:30",
+                "end": "2026-07-20T22:21:13.560792+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-20T22:21:36.682437+05:30",
+                "end": "2026-07-20T23:13:44.712075+05:30",
+                "minutes": 52.1,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "manual"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-21T16:42:52.092128+05:30",
+                "end": "2026-07-21T17:30:24.159379+05:30",
+                "minutes": 47.5,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "manual"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-21T19:12:28.256084+05:30",
+                "end": "2026-07-21T19:39:11.978866+05:30",
+                "minutes": 26.7,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "manual"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-22T19:10:37.719972+05:30",
+                "end": "2026-07-22T20:10:37.722753+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-22T20:29:52.054665+05:30",
+                "end": "2026-07-22T21:29:52.062761+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-22T21:30:08.601711+05:30",
+                "end": "2026-07-22T22:19:46.710251+05:30",
+                "minutes": 49.6,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "manual"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-23T18:48:39.706201+05:30",
+                "end": "2026-07-23T19:48:39.707773+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-23T19:57:21.866685+05:30",
+                "end": "2026-07-23T20:57:21.868814+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-23T21:01:57.886266+05:30",
+                "end": "2026-07-23T22:01:57.905380+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            }
+        ],
+        "894109884092669973": [
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-19T14:19:58.583573+05:30",
+                "end": "2026-07-19T15:19:58.593072+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-19T15:24:29.625874+05:30",
+                "end": "2026-07-19T16:24:29.639762+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-19T16:42:41.283240+05:30",
+                "end": "2026-07-19T17:42:41.312820+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            }
+        ],
+        "1143251199269814413": [
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-23T20:45:34.837524+05:30",
+                "end": "2026-07-23T21:45:34.841822+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-23T22:09:33.246255+05:30",
+                "end": "2026-07-23T23:09:33.252868+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-24T20:34:36.905538+05:30",
+                "end": "2026-07-24T21:34:36.909798+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-24T22:58:23.897421+05:30",
+                "end": "2026-07-24T23:01:09.478096+05:30",
+                "minutes": 2.8,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "manual"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-25T19:51:05.398059+05:30",
+                "end": "2026-07-25T20:51:05.399764+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-25T21:07:57.338566+05:30",
+                "end": "2026-07-25T22:07:57.376889+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-25T22:20:07.323128+05:30",
+                "end": "2026-07-25T23:20:07.336831+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-08-03T21:53:11.061987+05:30",
+                "end": "2026-08-03T22:53:11.063769+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            }
+        ],
+        "671669229182779392": [
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-07-26T18:10:01.743941+05:30",
+                "end": "2026-07-26T19:10:01.748883+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            }
+        ],
+        "729948095223300166": [
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-08-02T18:38:38.393479+05:30",
+                "end": "2026-08-02T19:38:38.406762+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-09-03T17:02:03.303057+05:30",
+                "end": "2026-09-03T18:02:03.320263+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            }
+        ],
+        "567748257984544783": [
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-08-14T20:50:39.675671+05:30",
+                "end": "2026-08-14T21:50:39.682247+05:30",
+                "minutes": 60.0,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "auto"
+            },
+            {
+                "city": "NEXUS MEDIC",
+                "start": "2026-08-15T16:47:59.026623+05:30",
+                "end": "2026-08-15T16:48:11.456891+05:30",
+                "minutes": 0.2,
+                "guild_name": "\ud835\udc7b\ud835\udc6c\ud835\udc68\ud835\udc74 \ud835\udc77\ud835\udc70\ud835\udc73\ud835\udc73\ud835\udc69\ud835\udc76\ud835\udc7f",
+                "reason": "manual"
+            }
+        ]
+    },
+    "registered_panels": [
+        {
+            "channel_id": 1368882811699728447,
+            "message_id": 1517258484419264542
+        }
+    ],
+    "registered_active_only": [
+        {
+            "channel_id": 1368882811699728447,
+            "message_id": 1516365859298480189
+        },
+        {
+            "channel_id": 1517254252018270380,
+            "message_id": 1517389270178988073
+        }
+    ]
+}
